@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ACL Tear",
+    "symptoms": ["Severe knee pain", "Instability", "Swelling"],
+    "treatment": [
+      "Rest and ice",
+      "Physiotherapy",
+      "Surgical repair (if severe)",
+      "Gradual strength training"
+    ],
+    "prevention": [
+      "Proper warm-up",
+      "Strengthen leg muscles",
+      "Agility drills"
+    ],
+    "recovery_time": "6-9 months",
+    "video_guide": "https://www.youtube.com/watch?v=ZQel4VvUQCc"
+  },
+  {
+    "name": "Hamstring Strain",
+    "symptoms": ["Sudden pain", "Muscle spasm", "Bruising"],
+    "treatment": [
+      "Rest and ice",
+      "Stretching (after pain decreases)",
+      "Gradual return to activity"
+    ],
+    "prevention": [
+      "Regular stretching",
+      "Incremental training loads"
+    ],
+    "recovery_time": "2-6 weeks",
+    "video_guide": "https://www.youtube.com/watch?v=ZG2UnIaKhi0"
+  }
+]
